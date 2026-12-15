@@ -1,0 +1,40 @@
+{
+  "channel": "stable",
+  "product": "Warder Live TV",
+  "release": {
+    "bytes": 780020,
+    "notes": "First public release. Browse live TV and webcams by country or category, search, and save favourites directly in Enigma2.",
+    "notes_i18n": {
+      "al": "Versioni i parë publik. TV drejtpërdrejt dhe kamera uebi sipas vendit ose kategorisë, kërkim dhe të preferuar në Enigma2.",
+      "cs": "První veřejné vydání. Živá TV a webkamery podle zemí a kategorií, vyhledávání a oblíbené přímo v Enigma2.",
+      "de": "Erste öffentliche Version. Live-TV und Webcams nach Land oder Kategorie, Suche und Favoriten direkt in Enigma2.",
+      "el": "Πρώτη δημόσια έκδοση. Ζωντανή τηλεόραση και κάμερες ανά χώρα ή κατηγορία, αναζήτηση και αγαπημένα μέσα στο Enigma2.",
+      "en": "First public release. Browse live TV and webcams by country or category, search, and save favourites directly in Enigma2.",
+      "es": "Primera versión pública. TV en directo y cámaras web por país o categoría, búsqueda y favoritos en Enigma2.",
+      "et": "Esimene avalik väljalase. Otse-TV ja veebikaamerad riigi või kategooria järgi, otsing ja lemmikud otse Enigma2-s.",
+      "fa": "نخستین انتشار عمومی. تلویزیون زنده و وب‌کم‌ها بر اساس کشور یا دسته، همراه با جست‌وجو و علاقه‌مندی‌ها در Enigma2.",
+      "fr": "Première version publique. Télévision en direct et webcams par pays ou catégorie, recherche et favoris dans Enigma2.",
+      "hu": "Első nyilvános kiadás. Élő tévé és webkamerák ország vagy kategória szerint, keresés és kedvencek az Enigma2-ben.",
+      "it": "Prima versione pubblica. TV in diretta e webcam per paese o categoria, ricerca e preferiti in Enigma2.",
+      "lt": "Pirmasis viešas leidimas. Tiesioginė TV ir internetinės kameros pagal šalį ar kategoriją, paieška ir mėgstamiausi tiesiog Enigma2.",
+      "nl": "Eerste openbare versie. Live-tv en webcams per land of categorie, zoeken en favorieten rechtstreeks in Enigma2.",
+      "pl": "Pierwsze publiczne wydanie. Telewizja na żywo i kamery internetowe według krajów lub kategorii, wyszukiwanie i ulubione w Enigma2.",
+      "pt": "Primeira versão pública. TV em direto e webcams por país ou categoria, pesquisa e favoritos no Enigma2.",
+      "ro": "Prima versiune publică. TV în direct și camere web după țară sau categorie, căutare și favorite în Enigma2.",
+      "ru": "Первый публичный выпуск. Прямой эфир и веб-камеры по странам и категориям, поиск и избранное прямо в Enigma2.",
+      "sk": "Prvé verejné vydanie. Živá TV a webkamery podľa krajín a kategórií, vyhľadávanie a obľúbené priamo v Enigma2.",
+      "tr": "İlk herkese açık sürüm. Enigma2 içinde ülkeye veya kategoriye göre canlı TV ve web kameraları, arama ve favoriler.",
+      "uk": "Перший публічний випуск. Прямий ефір і вебкамери за країнами або категоріями, пошук та обране в Enigma2.",
+      "zh": "首个公开版本。在 Enigma2 中按国家或类别浏览直播电视和网络摄像头，并使用搜索与收藏功能。"
+    },
+    "sha256": "3380cd5819fa6b48d4c4f142a9ed3e7280165b4114dcb4b93217b1c47a13375a",
+    "tag": "warder-livetv-v0.1.4",
+    "url": "https://github.com/Evolution-by-Warder/Live-TV-Warder-Evolution/releases/download/warder-livetv-v0.1.4/enigma2-plugin-extensions-livetv-warder-evolution_0.1.4_all.ipk",
+    "version": "0.1.4",
+    "warder_signature": {
+      "manifest_b64": "eyJiYWxpayI6ImVuaWdtYTItcGx1Z2luLWV4dGVuc2lvbnMtbGl2ZXR2LXdhcmRlci1ldm9sdXRpb24iLCJjb21taXQiOiJjMjUzOTliYTNiZTM0OGJmMmY0YTI1ODQ2OGFhMGViNDhhZjk5MzU4Iiwia2FuYWwiOiJzdGFibGUiLCJwcm9qZWt0IjoiRXZvbHV0aW9uLWJ5LVdhcmRlci9MaXZlLVRWLVdhcmRlci1Fdm9sdXRpb24iLCJzY2hlbWEiOjEsInNoYTI1NiI6IjMzODBjZDU4MTlmYTZiNDhkNGM0ZjE0MmE5ZWQzZTcyODAxNjViNDExNGRjYjRiOTMyMTdiMWM0N2ExMzM3NWEiLCJ2ZXJ6aWEiOiIwLjEuNCIsInZlcnppYV9iYWxpa2EiOiIwLjEuNC0xIn0K",
+      "podpis_b64": "WETw1qvHqAYyXTT+bC/7e42jiP+CTDe2It+ikoV6QGiA0PCUCLpqrwBTZYJ0rJUM6FdZRsuE8vkS0s+kxUYcCQ=="
+    }
+  },
+  "schema": 1
+}
